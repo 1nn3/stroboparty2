@@ -1,0 +1,7 @@
+sounddevice
+soundfile
+pygame
+pygame_shaders
+numpy
+imageio
+matplotlib
